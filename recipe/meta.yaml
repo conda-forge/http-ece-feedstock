@@ -1,18 +1,18 @@
 {% set name = "http-ece" %}
-{% set version = "1.2.1" %}
+{% set version = "1.2.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/http_ece-{{ version }}.tar.gz
-  sha256: 8c6ab23116bbf6affda894acfd5f2ca0fb8facbcbb72121c11c75c33e7ce8cff
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/http_ece-{{ version }}.tar.gz
+  sha256: d7e95e89dead17651b06cc1db2fef088f0516cee61abf80672ff924f2e266ec6
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
