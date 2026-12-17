@@ -1,5 +1,5 @@
 {% set name = "http-ece" %}
-{% set version = "1.2.2" %}
+{% set version = "1.2.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/http_ece-{{ version }}.tar.gz
-  sha256: d7e95e89dead17651b06cc1db2fef088f0516cee61abf80672ff924f2e266ec6
+  sha256: c8189e4452769d3fd25f4bbaeeeb13338f64ee6fc1188bb8cd8a992a3c69acdd
 
 build:
   noarch: python
